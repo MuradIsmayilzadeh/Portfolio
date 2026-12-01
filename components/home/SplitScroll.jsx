@@ -77,7 +77,7 @@ export default function SplitScroll({ steps, tiles }) {
 
         <div className="split__center" aria-hidden="true">
           <div className="split__hud mono">
-            <span>{'// CAPABILITY'}</span>
+            <span>{'Capability'}</span>
             <span className="split__count" ref={counter}>01</span>
           </div>
           <div className="split__rail"><span ref={bar} /></div>

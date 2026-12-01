@@ -18,7 +18,7 @@ export default function About() {
     <>
       <section className="wrap section--top" data-shape="helix" data-shape-x="-0.34" data-shape-scale="0.9" data-shape-o="0.35">
         <Reveal className="page-head" variant="none">
-          <Decode className="eyebrow" text="// 02 — About" />
+          <Decode className="eyebrow" text="02 — About" />
           <h1 className="h1"><SplitText text="About me" /></h1>
         </Reveal>
 
@@ -71,7 +71,7 @@ export default function About() {
 
       <section className="wrap section" data-shape="torus" data-shape-x="0" data-shape-scale="1.2" data-shape-o="0.3">
         <Reveal className="section__head">
-          <Decode className="eyebrow" text="// Stack" />
+          <Decode className="eyebrow" text="Stack" />
           <h2 className="h2"><SplitText text="Tools I reach for" by="word" /></h2>
         </Reveal>
         <div className="skills">
@@ -96,7 +96,7 @@ export default function About() {
 
       <section className="wrap section section--bottom" data-shape="galaxy" data-shape-x="0.25" data-shape-o="0.4">
         <Reveal className="section__head">
-          <Decode className="eyebrow" text="// Log" />
+          <Decode className="eyebrow" text="Log" />
           <h2 className="h2"><SplitText text="Timeline" by="word" /></h2>
         </Reveal>
         <ScrollVar as="ol" className="timeline" mode="read">

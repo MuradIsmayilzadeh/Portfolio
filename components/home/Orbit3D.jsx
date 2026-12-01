@@ -112,7 +112,7 @@ export default function Orbit3D({ items, title = 'The stack' }) {
     >
       <div className="orbit__sticky">
         <div className="orbit__head wrap">
-          <Decode className="eyebrow" text={`// ${title}`} />
+          <Decode className="eyebrow" text={title} />
           <span className="orbit__count mono" ref={count}>01</span>
         </div>
 

@@ -29,7 +29,7 @@ export default function Contact() {
   return (
     <section className="wrap section--top section--bottom" data-shape="sphere" data-shape-x="0.3" data-shape-y="-0.15" data-shape-scale="0.6" data-shape-o="0.6" data-shape-my="-0.3" data-shape-ms="0.5">
       <Reveal className="page-head" variant="none">
-        <Decode className="eyebrow" text="// 03 — Contact" />
+        <Decode className="eyebrow" text="03 — Contact" />
         <h1 className="h1"><SplitText text="Let's talk" /></h1>
         <Reveal as="p" className="lead" delay={300}>
           A project, a role, a game idea or just a question — I usually reply within 24 hours.

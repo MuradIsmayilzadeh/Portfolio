@@ -1,4 +1,4 @@
-import { Space_Grotesk, JetBrains_Mono } from 'next/font/google'
+import { Inter_Tight, JetBrains_Mono } from 'next/font/google'
 import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
 import Cursor from '../components/Cursor'
@@ -9,7 +9,7 @@ import ShapeField from '../components/ShapeField'
 import { profile } from '../data/site'
 import './globals.css'
 
-const display = Space_Grotesk({
+const display = Inter_Tight({
   subsets: ['latin', 'latin-ext'],
   variable: '--font-display',
   display: 'swap',

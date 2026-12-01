@@ -109,7 +109,7 @@ export default function Home() {
       {/* STATEMENT ------------------------------------------------------- */}
       <section className="wrap statement" data-shape="knot" data-shape-x="-0.27" data-shape-scale="0.85">
         <div className="statement__body">
-          <Decode className="eyebrow" text="// Approach" />
+          <Decode className="eyebrow" text="Approach" />
           <ScrubText
             className="statement__text"
             text="I learn by going one layer deeper. Gameplay led me to engines, engines led me to rendering and memory, and shipping real platforms taught me what it takes to make software people actually rely on."
@@ -120,7 +120,7 @@ export default function Home() {
       {/* SPLIT SCROLL ---------------------------------------------------- */}
       <section className="wrap section__head split-head">
         <Reveal>
-          <Decode className="eyebrow" text="// What I do" />
+          <Decode className="eyebrow" text="What I do" />
           <h2 className="h2">
             <SplitText text="From the render loop to production" by="word" />
           </h2>
@@ -147,7 +147,7 @@ export default function Home() {
 
       {/* HORIZONTAL WORK ------------------------------------------------- */}
       <HorizontalWork projects={rail}>
-        <Decode className="eyebrow" text="// Selected work" />
+        <Decode className="eyebrow" text="Selected work" />
         <h2 className="h2">Things I&apos;m proud of</h2>
         <p className="muted">
           {liveCount} of them run live in your browser —{' '}
@@ -158,7 +158,7 @@ export default function Home() {
       {/* CTA ------------------------------------------------------------- */}
       <section className="wrap section cta" data-shape="sphere" data-shape-x="0" data-shape-scale="1.35" data-shape-o="0.5">
         <Reveal className="cta__inner" variant="none">
-          <Decode className="eyebrow" text="// Next" />
+          <Decode className="eyebrow" text="Next" />
           <h2 className="cta__title">
             <SplitText text="Let's build" />
             <SplitText text="something real." className="accent" delay={250} />

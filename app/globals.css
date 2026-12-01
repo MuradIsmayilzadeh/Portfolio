@@ -2,30 +2,30 @@
    Tokens
    ========================================================================== */
 :root {
-  --bg: #07080a;
-  --bg-2: #0d0f12;
+  --bg: #0c0b09;
+  --bg-2: #13110e;
   --surface: rgba(255, 255, 255, 0.025);
   --surface-2: rgba(255, 255, 255, 0.05);
   --line: rgba(255, 255, 255, 0.08);
   --line-2: rgba(255, 255, 255, 0.16);
-  --text: #e9ecef;
-  --muted: #8a919a;
-  --dim: #4a5058;
-  --accent: #c4ff4d;
-  --accent-ink: #0a0d03;
-  --accent-soft: rgba(196, 255, 77, 0.12);
+  --text: #ece7dc;
+  --muted: #958e82;
+  --dim: #57524a;
+  --accent: #c9a96e;
+  --accent-ink: #100d08;
+  --accent-soft: rgba(201, 169, 110, 0.12);
   --warn: #ffb547;
-  --info: #5ee1ff;
+  --info: #b8c0c7;
 
-  --radius: 14px;
-  --radius-sm: 8px;
+  --radius: 4px;
+  --radius-sm: 2px;
   --wrap: 1240px;
   --gutter: clamp(16px, 4vw, 40px);
   --nav-h: 68px;
   --ease: cubic-bezier(0.2, 0.7, 0.1, 1);
   --ease-io: cubic-bezier(0.76, 0, 0.24, 1);
 
-  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-display: "Inter Tight", system-ui, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, monospace;
 }
 
@@ -63,10 +63,10 @@ html:not(.lenis) {
   min-height: 48px;
   border: 3px solid transparent;
   border-radius: 999px;
-  background: rgba(196, 255, 77, 0.28) padding-box;
+  background: rgba(201, 169, 110, 0.28) padding-box;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background-color: rgba(196, 255, 77, 0.6);
+  background-color: rgba(201, 169, 110, 0.6);
 }
 ::-webkit-scrollbar-thumb:active {
   background-color: var(--accent);
@@ -80,7 +80,7 @@ html:not(.lenis) {
 @supports not selector(::-webkit-scrollbar) {
   html {
     scrollbar-width: thin;
-    scrollbar-color: rgba(196, 255, 77, 0.4) var(--bg);
+    scrollbar-color: rgba(201, 169, 110, 0.4) var(--bg);
   }
 }
 
@@ -129,7 +129,7 @@ html.has-rail::-webkit-scrollbar {
   inset: 0 0 auto;
   height: calc(var(--p, 0) * 100%);
   background: linear-gradient(to bottom, transparent, var(--accent));
-  box-shadow: 0 0 8px rgba(196, 255, 77, 0.5);
+  box-shadow: 0 0 8px rgba(201, 169, 110, 0.5);
 }
 .rail__ticks i {
   position: absolute;
@@ -161,7 +161,7 @@ html.has-rail::-webkit-scrollbar {
 .rail__face--front {
   transform: translateZ(3.5px);
   background: linear-gradient(to bottom, #e4ff9e, var(--accent) 40%, #86b52a);
-  box-shadow: 0 0 14px rgba(196, 255, 77, 0.55);
+  box-shadow: 0 0 14px rgba(201, 169, 110, 0.55);
 }
 .rail__face--back {
   transform: rotateY(180deg) translateZ(3.5px);
@@ -390,7 +390,7 @@ html.has-cursor * {
   height: 8px;
   margin: -4px 0 0 -4px;
   background: var(--accent);
-  box-shadow: 0 0 0 1.5px rgba(7, 8, 10, 0.9), 0 0 10px rgba(196, 255, 77, 0.6);
+  box-shadow: 0 0 0 1.5px rgba(7, 8, 10, 0.9), 0 0 10px rgba(201, 169, 110, 0.6);
   transition: width 0.2s var(--ease), height 0.2s var(--ease), margin 0.2s var(--ease), background 0.2s;
 }
 .has-cursor .cursor-dot.is-down {
@@ -413,7 +413,7 @@ html.has-cursor * {
   width: 34px;
   height: 34px;
   margin: -17px 0 0 -17px;
-  border: 1px solid rgba(196, 255, 77, 0.5);
+  border: 1px solid rgba(201, 169, 110, 0.5);
   transition: width 0.25s var(--ease), height 0.25s var(--ease), margin 0.25s var(--ease),
     background 0.25s, opacity 0.2s;
 }
@@ -890,7 +890,7 @@ html.is-booting .boot {
   background: #fff;
 }
 .btn--primary:hover {
-  box-shadow: 0 0 0 6px var(--accent-soft), 0 0 40px rgba(196, 255, 77, 0.35);
+  box-shadow: 0 0 0 6px var(--accent-soft), 0 0 40px rgba(201, 169, 110, 0.35);
 }
 .btn--ghost {
   border: 1px solid var(--line-2);
@@ -939,15 +939,15 @@ html.is-booting .boot {
   height: 8px;
   border-radius: 50%;
   background: var(--accent);
-  box-shadow: 0 0 0 0 rgba(196, 255, 77, 0.6);
+  box-shadow: 0 0 0 0 rgba(201, 169, 110, 0.6);
   animation: pulse 2s infinite;
 }
 @keyframes pulse {
   70% {
-    box-shadow: 0 0 0 10px rgba(196, 255, 77, 0);
+    box-shadow: 0 0 0 10px rgba(201, 169, 110, 0);
   }
   100% {
-    box-shadow: 0 0 0 0 rgba(196, 255, 77, 0);
+    box-shadow: 0 0 0 0 rgba(201, 169, 110, 0);
   }
 }
 .hero__title {
@@ -1250,7 +1250,7 @@ html.is-booting .boot {
 }
 .split__tile:nth-child(3n) {
   margin-right: 10%;
-  border-color: rgba(196, 255, 77, 0.25);
+  border-color: rgba(201, 169, 110, 0.25);
 }
 .split__tile span {
   color: var(--dim);
@@ -1444,7 +1444,7 @@ html.is-booting .boot {
   content: '';
   position: absolute;
   inset: 0;
-  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 0%), rgba(196, 255, 77, 0.13), transparent 45%);
+  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 0%), rgba(201, 169, 110, 0.13), transparent 45%);
   opacity: 0;
   transition: opacity 0.4s;
   pointer-events: none;
@@ -1489,7 +1489,7 @@ html.is-booting .boot {
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--accent);
-  border: 1px solid rgba(196, 255, 77, 0.35);
+  border: 1px solid rgba(201, 169, 110, 0.35);
   border-radius: 999px;
 }
 .card__text {
@@ -1552,7 +1552,7 @@ a.card__cta:hover {
 }
 a.card__cta--live:hover {
   color: var(--accent-ink);
-  box-shadow: 0 0 18px rgba(196, 255, 77, 0.45);
+  box-shadow: 0 0 18px rgba(201, 169, 110, 0.45);
 }
 
 .tag {
@@ -1718,7 +1718,7 @@ a.card__cta--live:hover {
   left: 0;
   right: 0;
   height: 30%;
-  background: linear-gradient(to bottom, transparent, rgba(196, 255, 77, 0.12), transparent);
+  background: linear-gradient(to bottom, transparent, rgba(201, 169, 110, 0.12), transparent);
   animation: scan 4.5s linear infinite;
   pointer-events: none;
 }
@@ -1800,7 +1800,7 @@ a.card__cta--live:hover {
   transition: border-color 0.3s, background 0.3s;
 }
 .skillset:hover {
-  border-color: rgba(196, 255, 77, 0.3);
+  border-color: rgba(201, 169, 110, 0.3);
   background: var(--surface-2);
 }
 .skillset__title {
@@ -1887,7 +1887,7 @@ a.card__cta--live:hover {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background:
-    radial-gradient(circle at 0% 100%, rgba(196, 255, 77, 0.12), transparent 55%),
+    radial-gradient(circle at 0% 100%, rgba(201, 169, 110, 0.12), transparent 55%),
     var(--surface);
   margin-bottom: 28px;
 }
@@ -2077,7 +2077,7 @@ a.card__cta--live:hover {
   left: 0;
   color: var(--accent);
   -webkit-text-stroke: 0;
-  text-shadow: 0 0 24px rgba(196, 255, 77, 0.55);
+  text-shadow: 0 0 24px rgba(201, 169, 110, 0.55);
   -webkit-mask-image: radial-gradient(circle at var(--fx) var(--fy), #000 0, rgba(0, 0, 0, 0.5) 7%, transparent 16%);
   mask-image: radial-gradient(circle at var(--fx) var(--fy), #000 0, rgba(0, 0, 0, 0.5) 7%, transparent 16%);
   opacity: 0;
@@ -2166,8 +2166,8 @@ html.is-dragging .cursor-ring {
   transform-origin: 50% 0;
   transform: rotateX(68deg);
   background-image:
-    linear-gradient(rgba(196, 255, 77, 0.22) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(196, 255, 77, 0.14) 1px, transparent 1px);
+    linear-gradient(rgba(201, 169, 110, 0.22) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(201, 169, 110, 0.14) 1px, transparent 1px);
   background-size: 64px 64px;
   animation: floor 3.2s linear infinite;
 }
@@ -2184,7 +2184,7 @@ html.is-dragging .cursor-ring {
 }
 /* subtle colour split on the solid line only (on outlined glyphs it smears) */
 .hero__title:hover .hero__line:not(.hero__line--outline) .split-text__ch {
-  text-shadow: -0.02em 0 rgba(94, 225, 255, 0.55), 0.02em 0 rgba(255, 60, 120, 0.45);
+  text-shadow: -0.02em 0 rgba(184, 192, 199, 0.55), 0.02em 0 rgba(255, 60, 120, 0.45);
 }
 .hero__title .is-in .split-text__ch:hover,
 .hero__title.is-in .split-text__ch:hover {
@@ -2291,8 +2291,8 @@ html.is-dragging .cursor-ring {
 }
 .orbit__tile.is-front {
   border-color: var(--accent);
-  background: linear-gradient(160deg, rgba(196, 255, 77, 0.16), rgba(9, 11, 13, 0.94));
-  box-shadow: 0 0 40px rgba(196, 255, 77, 0.22), inset 0 0 0 1px rgba(196, 255, 77, 0.3);
+  background: linear-gradient(160deg, rgba(201, 169, 110, 0.16), rgba(9, 11, 13, 0.94));
+  box-shadow: 0 0 40px rgba(201, 169, 110, 0.22), inset 0 0 0 1px rgba(201, 169, 110, 0.3);
 }
 .orbit__tile.is-front span {
   color: var(--accent);
@@ -2302,7 +2302,7 @@ html.is-dragging .cursor-ring {
   left: 50%;
   top: 50%;
   border-radius: 50%;
-  border: 1px dashed rgba(196, 255, 77, 0.22);
+  border: 1px dashed rgba(201, 169, 110, 0.22);
   transform: translate(-50%, -50%) rotateX(76deg);
 }
 .orbit__halo--a {
@@ -2314,7 +2314,7 @@ html.is-dragging .cursor-ring {
   width: min(80vw, 820px);
   aspect-ratio: 1;
   border-style: solid;
-  border-color: rgba(94, 225, 255, 0.14);
+  border-color: rgba(184, 192, 199, 0.14);
   animation: halo 30s linear infinite reverse;
 }
 @keyframes halo {
@@ -2345,8 +2345,8 @@ html.is-dragging .cursor-ring {
   background: linear-gradient(
     115deg,
     transparent 30%,
-    rgba(94, 225, 255, 0.08) 42%,
-    rgba(196, 255, 77, 0.1) 50%,
+    rgba(184, 192, 199, 0.08) 42%,
+    rgba(201, 169, 110, 0.1) 50%,
     rgba(255, 90, 160, 0.06) 58%,
     transparent 70%
   );
@@ -2721,7 +2721,7 @@ button {
   inset: 0;
   border-radius: inherit;
   pointer-events: none;
-  background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), rgba(196, 255, 77, 0.1), transparent 50%);
+  background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), rgba(201, 169, 110, 0.1), transparent 50%);
   opacity: 0;
   transition: opacity 0.4s;
 }
@@ -2790,7 +2790,7 @@ button {
 .nf__zero {
   color: transparent;
   -webkit-text-stroke: 2px var(--accent);
-  text-shadow: 0 0 40px rgba(196, 255, 77, 0.35);
+  text-shadow: 0 0 40px rgba(201, 169, 110, 0.35);
 }
 @keyframes nf-float {
   50% {

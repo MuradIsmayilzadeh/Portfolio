@@ -10,7 +10,7 @@ export const metadata = {
 export default function NotFound() {
   return (
     <section className="wrap nf" data-shape="galaxy" data-shape-x="0" data-shape-scale="1.2" data-shape-o="0.7">
-      <Decode className="eyebrow" text="// Error 404 — signal lost" />
+      <Decode className="eyebrow" text="Error 404 — signal lost" />
       <h1 className="nf__code" aria-label="404">
         <span>4</span>
         <span className="nf__zero">0</span>

@@ -15,7 +15,7 @@ export default function Projects() {
   return (
     <section className="wrap section--top section--bottom" data-shape="cube" data-shape-x="0.3" data-shape-y="-0.12" data-shape-scale="0.7" data-shape-o="0.5" data-shape-my="-0.25" data-shape-ms="0.6">
       <Reveal className="page-head" variant="none">
-        <Decode className="eyebrow" text="// 01 — Work" />
+        <Decode className="eyebrow" text="01 — Work" />
         <h1 className="h1"><SplitText text="Projects" /></h1>
         <Reveal as="p" className="lead" delay={300}>
           Games, a custom engine, production platforms and apps. {live} of them run live in

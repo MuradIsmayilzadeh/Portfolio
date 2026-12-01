@@ -338,7 +338,7 @@ export default function ShapeField() {
         const depth = (z2 + 1.2) / 2.4 // 0 far .. 1 near
         const size = 0.7 + depth * 1.9
         ctx.globalAlpha = Math.min(1, 0.12 + depth * 0.7 + flash * 0.3)
-        ctx.fillStyle = tint[i] === 1 || flash > 0.5 ? '#ffffff' : tint[i] === 2 ? '#5ee1ff' : '#c4ff4d'
+        ctx.fillStyle = tint[i] === 1 || flash > 0.5 ? '#ffffff' : tint[i] === 2 ? '#b8c0c7' : '#c9a96e'
         ctx.fillRect(px - size / 2, py - size / 2, size, size)
         if (tx !== 0 && links.length < 48 && depth > 0.35) links.push(px, py, depth)
       }
@@ -346,7 +346,7 @@ export default function ShapeField() {
       // "neural" link lines from the cursor to the nearest pushed points
       if (links.length) {
         ctx.lineWidth = 1
-        ctx.strokeStyle = '#c4ff4d'
+        ctx.strokeStyle = '#c9a96e'
         for (let i = 0; i < links.length; i += 3) {
           ctx.globalAlpha = 0.05 + links[i + 2] * 0.18
           ctx.beginPath()
